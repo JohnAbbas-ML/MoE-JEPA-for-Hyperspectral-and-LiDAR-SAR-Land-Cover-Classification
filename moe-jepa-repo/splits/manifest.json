@@ -1,0 +1,371 @@
+{
+ "patch": 11,
+ "block": {
+  "Augsburg": 32,
+  "Houston2013": 24,
+  "Trento": 20
+ },
+ "ratios": [
+  0.7,
+  0.15,
+  0.15
+ ],
+ "label_sha256": {
+  "Augsburg": "e18cd88748eaa603dabd6db0a79da9098ce9c71b53c66e5bf1ded18acff51414",
+  "Houston2013": "7a9c14898c38be96c9ad9afd81a1f387e606da29e9142a52964685605f76c86a",
+  "Trento": "4e7d00c5595d0bcc1f446d70803fea3b4804374a7970856ae12314d62352acbb"
+ },
+ "counts": {
+  "random/Augsburg/seed0": {
+   "train": 54805,
+   "val": 11744,
+   "test": 11745,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Augsburg/seed1": {
+   "train": 54805,
+   "val": 11744,
+   "test": 11745,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Augsburg/seed2": {
+   "train": 54805,
+   "val": 11744,
+   "test": 11745,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Augsburg/seed3": {
+   "train": 54805,
+   "val": 11744,
+   "test": 11745,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Augsburg/seed4": {
+   "train": 54805,
+   "val": 11744,
+   "test": 11745,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Augsburg/seed0": {
+   "train": 38644,
+   "val": 8298,
+   "test": 8283,
+   "discarded": 23069,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Augsburg/seed1": {
+   "train": 38030,
+   "val": 8141,
+   "test": 8161,
+   "discarded": 23962,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Augsburg/seed2": {
+   "train": 38656,
+   "val": 8295,
+   "test": 8265,
+   "discarded": 23078,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Augsburg/seed3": {
+   "train": 39025,
+   "val": 8384,
+   "test": 8345,
+   "discarded": 22540,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Augsburg/seed4": {
+   "train": 39828,
+   "val": 8525,
+   "test": 8562,
+   "discarded": 21379,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Houston2013/seed0": {
+   "train": 10520,
+   "val": 2254,
+   "test": 2255,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Houston2013/seed1": {
+   "train": 10520,
+   "val": 2254,
+   "test": 2255,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Houston2013/seed2": {
+   "train": 10520,
+   "val": 2254,
+   "test": 2255,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Houston2013/seed3": {
+   "train": 10520,
+   "val": 2254,
+   "test": 2255,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Houston2013/seed4": {
+   "train": 10520,
+   "val": 2254,
+   "test": 2255,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Houston2013/seed0": {
+   "train": 5549,
+   "val": 1189,
+   "test": 1189,
+   "discarded": 7102,
+   "absent_classes": {
+    "train": [],
+    "val": [
+     "Tennis court"
+    ],
+    "test": [
+     "Tennis court"
+    ]
+   }
+  },
+  "disjoint/Houston2013/seed1": {
+   "train": 6166,
+   "val": 1322,
+   "test": 1321,
+   "discarded": 6220,
+   "absent_classes": {
+    "train": [],
+    "val": [
+     "Tennis court"
+    ],
+    "test": [
+     "Tennis court"
+    ]
+   }
+  },
+  "disjoint/Houston2013/seed2": {
+   "train": 6230,
+   "val": 1335,
+   "test": 1335,
+   "discarded": 6129,
+   "absent_classes": {
+    "train": [],
+    "val": [
+     "Tennis court"
+    ],
+    "test": [
+     "Tennis court"
+    ]
+   }
+  },
+  "disjoint/Houston2013/seed3": {
+   "train": 5857,
+   "val": 1255,
+   "test": 1255,
+   "discarded": 6662,
+   "absent_classes": {
+    "train": [],
+    "val": [
+     "Tennis court"
+    ],
+    "test": [
+     "Tennis court"
+    ]
+   }
+  },
+  "disjoint/Houston2013/seed4": {
+   "train": 5813,
+   "val": 1246,
+   "test": 1245,
+   "discarded": 6725,
+   "absent_classes": {
+    "train": [],
+    "val": [
+     "Synthetic grass",
+     "Tennis court"
+    ],
+    "test": [
+     "Tennis court"
+    ]
+   }
+  },
+  "random/Trento/seed0": {
+   "train": 21149,
+   "val": 4532,
+   "test": 4533,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Trento/seed1": {
+   "train": 21149,
+   "val": 4532,
+   "test": 4533,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Trento/seed2": {
+   "train": 21149,
+   "val": 4532,
+   "test": 4533,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Trento/seed3": {
+   "train": 21149,
+   "val": 4532,
+   "test": 4533,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "random/Trento/seed4": {
+   "train": 21149,
+   "val": 4532,
+   "test": 4533,
+   "discarded": 0,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Trento/seed0": {
+   "train": 10193,
+   "val": 2185,
+   "test": 2184,
+   "discarded": 15652,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Trento/seed1": {
+   "train": 9884,
+   "val": 2116,
+   "test": 2121,
+   "discarded": 16093,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Trento/seed2": {
+   "train": 11053,
+   "val": 2374,
+   "test": 2369,
+   "discarded": 14418,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Trento/seed3": {
+   "train": 9803,
+   "val": 2102,
+   "test": 2100,
+   "discarded": 16209,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  },
+  "disjoint/Trento/seed4": {
+   "train": 10537,
+   "val": 2265,
+   "test": 2251,
+   "discarded": 15161,
+   "absent_classes": {
+    "train": [],
+    "val": [],
+    "test": []
+   }
+  }
+ }
+}
